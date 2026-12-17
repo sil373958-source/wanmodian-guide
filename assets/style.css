@@ -269,3 +269,15 @@ tr:hover td{background:rgba(239,227,208,.03)}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
+
+/* ---------- 语言切换 ---------- */
+.site-nav{margin-left:auto}
+.head-right{display:flex;align-items:center;gap:10px;flex:none}
+.lang-switch{display:inline-flex;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;font-size:12.5px;line-height:1;white-space:nowrap}
+.lang-switch a{padding:6px 10px;color:var(--mute);transition:color .2s,background .2s}
+.lang-switch a:hover{color:var(--bone)}
+.lang-switch a.on{background:var(--amber);color:#1a0f12;font-weight:700}
+@media (max-width:760px){
+  .head-right{margin-left:auto}
+  .site-nav{margin-left:0}
+}

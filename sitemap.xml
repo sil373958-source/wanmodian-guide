@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sil373958-source.github.io/wanmodian-guide/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sil373958-source.github.io/wanmodian-guide/guides/beginner.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sil373958-source.github.io/wanmodian-guide/guides/endings.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sil373958-source.github.io/wanmodian-guide/guides/keys.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -8,4 +8,12 @@
   <url><loc>https://sil373958-source.github.io/wanmodian-guide/guides/achievements.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sil373958-source.github.io/wanmodian-guide/guides/faq.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sil373958-source.github.io/wanmodian-guide/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/guides/beginner.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/guides/endings.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/guides/keys.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/guides/cards.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/guides/achievements.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/guides/faq.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://sil373958-source.github.io/wanmodian-guide/en/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
