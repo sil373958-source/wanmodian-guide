@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
+  <url><loc>https://example.com/guides/beginner.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://example.com/guides/endings.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://example.com/guides/keys.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://example.com/guides/cards.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://example.com/guides/achievements.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://example.com/guides/faq.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://example.com/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+</urlset>

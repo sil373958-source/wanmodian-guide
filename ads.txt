@@ -1,0 +1,2 @@
+# 部署并申请 Google AdSense 通过后，把下面一行换成 AdSense 后台「网站 > ads.txt」给你的那一行（去掉开头的 #）
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
